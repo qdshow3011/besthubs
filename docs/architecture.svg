@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="960" height="420" fill="#0d1117"/>
+  <text x="480" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#f0f6fc">BestHubs Architecture</text>
+  <g font-size="15" fill="#f0f6fc">
+    <rect x="40" y="90" width="240" height="240" rx="14" fill="#161b22" stroke="#2f81f7" stroke-width="2"/>
+    <text x="160" y="125" text-anchor="middle" font-weight="bold">Client App</text>
+    <text x="160" y="160" text-anchor="middle" fill="#8b949e">Flutter UI</text>
+    <text x="160" y="190" text-anchor="middle" fill="#8b949e">Home / Config / Data / Mine</text>
+    <text x="160" y="225" text-anchor="middle" fill="#8b949e">Tunnel extension</text>
+    <text x="160" y="255" text-anchor="middle" fill="#8b949e">Clash.Meta core</text>
+    <text x="160" y="290" text-anchor="middle" fill="#8b949e">Rule sets · Geo routing</text>
+
+    <rect x="400" y="70" width="220" height="120" rx="14" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+    <text x="510" y="105" text-anchor="middle" font-weight="bold">Panel Service</text>
+    <text x="510" y="135" text-anchor="middle" fill="#8b949e">Account &amp; balance</text>
+    <text x="510" y="162" text-anchor="middle" fill="#8b949e">Permission groups · Node sync</text>
+
+    <rect x="400" y="240" width="220" height="110" rx="14" fill="#161b22" stroke="#d29922" stroke-width="2"/>
+    <text x="510" y="275" text-anchor="middle" font-weight="bold">Nodes</text>
+    <text x="510" y="305" text-anchor="middle" fill="#8b949e">Latency-tested pool</text>
+    <text x="510" y="330" text-anchor="middle" fill="#8b949e">Auto-sorted by delay</text>
+
+    <rect x="730" y="90" width="190" height="100" rx="14" fill="#161b22" stroke="#8b949e" stroke-width="2"/>
+    <text x="825" y="132" text-anchor="middle" font-weight="bold">Internet</text>
+    <text x="825" y="160" text-anchor="middle" fill="#8b949e">Proxied traffic</text>
+
+    <rect x="730" y="240" width="190" height="100" rx="14" fill="#161b22" stroke="#8b949e" stroke-width="2"/>
+    <text x="825" y="282" text-anchor="middle" font-weight="bold">Direct</text>
+    <text x="825" y="310" text-anchor="middle" fill="#8b949e">Local traffic bypass</text>
+  </g>
+  <g stroke="#8b949e" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#8b949e"/></marker></defs>
+    <path d="M280 140 L395 130"/>
+    <path d="M280 260 L395 290"/>
+    <path d="M620 290 L725 160"/>
+    <path d="M280 320 C 500 390, 650 340, 725 305"/>
+  </g>
+  <g font-size="13" fill="#8b949e">
+    <text x="337" y="118" text-anchor="middle">sync</text>
+    <text x="337" y="262" text-anchor="middle">tunnel</text>
+    <text x="690" y="205" text-anchor="middle">proxy</text>
+    <text x="520" y="392" text-anchor="middle">smart routing: local destinations go direct</text>
+  </g>
+</svg>
