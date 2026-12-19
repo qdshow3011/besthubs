@@ -59,8 +59,8 @@ flowchart LR
 
 - `client/` — Flutter client (iOS / Android / macOS / Windows / Linux),
   derived from FlClash, GPL-3.0.
-- `server/` — panel backend (account, permission groups, node
-  management, billing), derived from Xboard, MIT.
+- The panel backend (account, permission groups, node management,
+  billing) is not part of this repository.
 
 ## Tech stack
 
@@ -69,7 +69,6 @@ flowchart LR
 | Client UI | Flutter / Dart, Riverpod |
 | Proxy core | Clash.Meta (rule-set based routing) |
 | iOS tunnel | Network Extension (Packet Tunnel), thin extension layer |
-| Panel | Laravel (PHP) + MySQL + Redis |
 | Local data | Drift (SQLite) |
 
 ## Build from source
@@ -84,12 +83,8 @@ flutter run          # debug build on a connected device
 
 Platform release builds follow the standard Flutter toolchain for each
 target (`flutter build apk` / `ios` / `macos` / `windows` / `linux`).
-The panel in `server/` is a standard Laravel application
-(`composer install`, configure `.env`, `php artisan migrate`).
 
 ## License
 
 The client is licensed under **GPL-3.0** (see [`LICENSE`](LICENSE)).
-The server component is **MIT**-licensed; its license notice is kept
-with the server source. Upstream projects: FlClash (client) and
-Xboard (panel) — thanks to both.
+Upstream project: FlClash — thanks to its authors.

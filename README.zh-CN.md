@@ -51,8 +51,7 @@ flowchart LR
 
 - `client/` — Flutter 客户端（iOS / Android / macOS / Windows /
   Linux），衍生自 FlClash，GPL-3.0。
-- `server/` — 面板后端（账户、权限组、节点管理、计费），
-  衍生自 Xboard，MIT。
+- 面板后端（账户、权限组、节点管理、计费）不在本仓库内。
 
 ## 技术栈
 
@@ -61,7 +60,6 @@ flowchart LR
 | 客户端界面 | Flutter / Dart，Riverpod |
 | 代理内核 | Clash.Meta（规则集分流） |
 | iOS 隧道 | Network Extension（Packet Tunnel），薄扩展层 |
-| 面板 | Laravel（PHP）+ MySQL + Redis |
 | 本地数据 | Drift（SQLite） |
 
 ## 从源码构建
@@ -76,11 +74,8 @@ flutter run          # 在已连接设备上调试运行
 
 各平台发行构建走标准 Flutter 工具链
 （`flutter build apk` / `ios` / `macos` / `windows` / `linux`）。
-`server/` 面板是标准 Laravel 应用
-（`composer install`，配置 `.env`，`php artisan migrate`）。
 
 ## 许可证
 
 客户端采用 **GPL-3.0**（见 [`LICENSE`](LICENSE)）。
-服务端组件采用 **MIT**，许可证声明保留在服务端源码中。
-上游项目：FlClash（客户端）与 Xboard（面板），在此致谢。
+上游项目：FlClash，在此致谢。
